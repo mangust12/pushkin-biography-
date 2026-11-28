@@ -1,40 +1,62 @@
-/* Настройки всей страницы */
-body {
-  background-color: #f4f1ea; /* Теплый бумажный оттенок фона */
-  font-family: Georgia, serif; /* Классический книжный шрифт */
-  color: #2c2c2c; /* Мягкий темно-серый цвет текста */
-  margin: 0;
-  padding: 40px 20px;
-}
-
-/* Белая карточка по центру экрана */
-.card {
-  max-width: 700px; /* Ограничиваем ширину, чтобы удобно читать */
-  margin: 0 auto; /* Выравниваем карточку ровно по центру */
-  background-color: #ffffff;
-  padding: 40px;
-  border-radius: 15px; /* Закругляем углы */
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); /* Добавляем легкую тень */
-}
-
-/* Оформление портрета */
-img {
-  width: 220px;
-  border-radius: 10px;
-  display: block;
-  margin: 0 auto 25px; /* Картинка по центру и отступ снизу */
-}
-
-/* Заголовок */
-h1 {
+/* Подзаголовок */
+h2 {
   text-align: center;
-  color: #1a1a1a;
+  margin-top: 35px;
   margin-bottom: 20px;
+  color: #1a1a1a;
 }
 
-/* Обычный текст (абзацы) */
-p {
-  font-size: 18px;
-  line-height: 1.6; /* Расстояние между строками, чтобы текст не слипался */
-  margin-bottom: 15px;
+/* ГЛАВНАЯ МАГИЯ: ставим карточки в ряд через Flexbox */
+.books {
+  display: flex; /* Включаем гибкий ряд */
+  gap: 15px; /* Делаем аккуратные отступы между карточками */
+  margin-bottom: 30px;
+}
+
+/* Оформление каждой маленькой карточки */
+.book-item {
+  flex: 1; /* Делаем все 3 колонки одинаковой ширины */
+  background-color: #f9f7f2;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #e5e0d5;
+  transition: transform 0.3s ease; /* Плавность для анимации */
+}
+
+/* Эффект при наведении мышки на карточку */
+.book-item:hover {
+  transform: translateY(-5px); /* Карточка слегка приподнимается вверх */
+}
+
+.book-item h3 {
+  margin-top: 0;
+  font-size: 16px;
+  color: #8b4513;
+}
+
+.book-item p {
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+/* Оформление живой кнопки */
+.btn {
+  display: block; /* Чтобы можно было задать ширину и выровнять по центру */
+  width: 220px;
+  margin: 0 auto; /* Ставим кнопку ровно по центру */
+  padding: 14px 20px;
+  background-color: #8b4513; /* Благородный коричневый цвет */
+  color: #ffffff; /* Белый текст */
+  text-align: center;
+  text-decoration: none; /* Убираем стандартное подчеркивание ссылки */
+  font-family: sans-serif; /* Четкий шрифт без засечек для кнопки */
+  font-weight: bold;
+  border-radius: 8px;
+  transition: background-color 0.3s ease, transform 0.2s ease; /* Плавный переход */
+}
+
+/* Анимация кнопки при наведении мышки (:hover) */
+.btn:hover {
+  background-color: #a0522d; /* Кнопка становится светлее */
+  transform: scale(1.03); /* Слегка увеличивается */
 }
