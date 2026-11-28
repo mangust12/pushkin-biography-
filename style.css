@@ -1,0 +1,40 @@
+/* Настройки всей страницы */
+body {
+  background-color: #f4f1ea; /* Теплый бумажный оттенок фона */
+  font-family: Georgia, serif; /* Классический книжный шрифт */
+  color: #2c2c2c; /* Мягкий темно-серый цвет текста */
+  margin: 0;
+  padding: 40px 20px;
+}
+
+/* Белая карточка по центру экрана */
+.card {
+  max-width: 700px; /* Ограничиваем ширину, чтобы удобно читать */
+  margin: 0 auto; /* Выравниваем карточку ровно по центру */
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 15px; /* Закругляем углы */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); /* Добавляем легкую тень */
+}
+
+/* Оформление портрета */
+img {
+  width: 220px;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto 25px; /* Картинка по центру и отступ снизу */
+}
+
+/* Заголовок */
+h1 {
+  text-align: center;
+  color: #1a1a1a;
+  margin-bottom: 20px;
+}
+
+/* Обычный текст (абзацы) */
+p {
+  font-size: 18px;
+  line-height: 1.6; /* Расстояние между строками, чтобы текст не слипался */
+  margin-bottom: 15px;
+}
